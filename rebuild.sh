@@ -25,10 +25,10 @@ if ! ./push.sh; then
 fi
 
 # Recreate local container with the new image
-if ! docker compose up -d; then
-    echo "===== $(date +'%F %T'): ERROR - recreating container failed ====="
-    exit 1
-fi
+#if ! docker compose up -d; then
+#    echo "===== $(date +'%F %T'): ERROR - recreating container failed ====="
+#    exit 1
+#fi
 
 # Remove old untagged images left over after rebuild
 docker image prune -f
